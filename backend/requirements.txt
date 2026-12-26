@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+# added in later phases:
+# psycopg[binary]
+# sqlalchemy
+# passlib[bcrypt]
+# python-jose[cryptography]
+# scikit-learn

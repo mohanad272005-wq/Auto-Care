@@ -1,0 +1,26 @@
+# ---- Python / backend ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.env
+.env
+*.sqlite3
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+build/
+.npm/
+*.log
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Secrets (never commit API keys) ----
+*.key
+secrets.*
